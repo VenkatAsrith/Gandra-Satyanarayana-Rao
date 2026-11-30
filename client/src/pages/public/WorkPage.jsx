@@ -1,19 +1,21 @@
-import React, { useState, useEffect, useMemo } from 'react';
+import React, { useState, useEffect } from 'react';
 import Header from '../../components/layout/Header';
 import Footer from '../../components/layout/Footer';
-import { api, resolveMediaUrl } from '../../services/api';
+import WorkSpreads from '../../components/public/WorkSpreads';
+import { api } from '../../services/api';
 import { useLanguage } from '../../i18n/LanguageContext';
-import { DEFAULT_PROJECTS } from '../../components/public/WorkSpreads';
 
 export default function WorkPage() {
-  const { isTelugu, t, formatDate } = useLanguage();
+  const { isTelugu, formatDate } = useLanguage();
   const [settings, setSettings] = useState(null);
   const [projects, setProjects] = useState([]);
   const [activities, setActivities] = useState([]);
-  const [categoryFilter, setCategoryFilter] = useState('all');
 
   useEffect(() => {
     window.scrollTo(0, 0);
+    document.title = isTelugu
+      ? 'అభివృద్ధి పనులు & శాసనసభ రికార్డు | గండ్ర సత్యనారాయణ రావు'
+      : 'Development Works & Legislative Record | Gandra Satyanarayana Rao';
 
     const loadData = async () => {
       try {
@@ -31,65 +33,39 @@ export default function WorkPage() {
     };
 
     loadData();
-  }, []);
-
-  const categories = useMemo(() => [
-    { key: 'all', label: isTelugu ? 'అన్ని ప్రాజెక్టులు' : 'All Projects' },
-    { key: 'irrigation', label: isTelugu ? 'సాగునీరు & కాలువలు' : 'Irrigation & Canals' },
-    { key: 'heritage', label: isTelugu ? 'ఆలయాలు & ఆధ్యాత్మికం' : 'Heritage & Temples' },
-    { key: 'housing', label: isTelugu ? 'ఇందిరమ్మ ఇళ్ళు & సంక్షేమం' : 'Housing & Welfare' },
-    { key: 'transit', label: isTelugu ? 'రవాణా & రోడ్లు' : 'Transit & Roads' },
-    { key: 'energy', label: isTelugu ? 'విద్యుత్ & సబ్‌స్టేషన్లు' : 'Power & Sub-stations' }
-  ], [isTelugu]);
-
-  // Only display projects directly from the live database
-  const combinedProjects = useMemo(() => {
-    return projects || [];
-  }, [projects]);
-
-  // Delete/hide categories that do not have related projects
-  const availableCategories = useMemo(() => {
-    return categories.filter((cat) => {
-      if (cat.key === 'all') return true;
-      return combinedProjects.some((p) => p.category === cat.key);
-    });
-  }, [categories, combinedProjects]);
-
-  const filteredProjects = useMemo(() => {
-    return combinedProjects.filter((p) => {
-      if (categoryFilter === 'all') return true;
-      return p.category === categoryFilter;
-    });
-  }, [combinedProjects, categoryFilter]);
+  }, [isTelugu]);
 
   return (
     <>
       <Header settings={settings} />
       <main id="main-content">
-        {/* Header */}
+        {/* Page Header */}
         <section className="page-header-section">
           <div className="container">
             <div className="page-header-content">
-              <div className="tag-label green">
-                {isTelugu ? 'తెలంగాణ శాసనసభ వేదిక' : 'Telangana Legislative Assembly'}
+              <div className="tag-label saffron">
+                {isTelugu ? 'భూపాలపల్లి సమగ్ర ప్రగతి & శాసనసభ వేదిక' : 'Constituency Development & Legislative Record'}
               </div>
               <h1 className="page-header-title">
-                {isTelugu ? 'శాసనసభ ప్రసంగాలు & ప్రజా సమస్యల ప్రాతినిధ్యం' : 'Legislative Interventions & Floor Record'}
+                {isTelugu ? 'అభివృద్ధి పనులు & శాసనసభ గళం' : 'Development Works & Legislative Interventions'}
               </h1>
               <p className="page-header-subtitle">
                 {isTelugu
-                  ? 'భూపాలపల్లి నియోజకవర్గ రైతాంగం, సింగరేణి కార్మికులు మరియు ప్రజా సమస్యలపై తెలంగాణ శాసనసభలో లేవనెత్తిన అధికారిక ప్రశ్నలు మరియు ప్రసంగాలు.'
-                  : 'Official Hansard record of legislative questions, zero-hour interventions, and floor demands representing the people of Bhupalpalle in the Telangana Legislative Assembly.'}
+                  ? 'భూపాలపల్లి నియోజకవర్గంలో మంజూరైన ప్రధాన సాగునీరు, దేవాలయాలు, విద్యుత్, గృహనిర్మాణ ప్రాజెక్టులు మరియు తెలంగాణ శాసనసభలో ప్రజా సమస్యలపై లేవనెత్తిన అధికారిక ప్రశ్నల సమగ్ర నివేదిక.'
+                  : 'A comprehensive chronicle of major infrastructure sanctions, irrigation modernizations, welfare housing, and documented floor questions delivered in the Telangana Legislative Assembly by MLA Gandra Satyanarayana Rao.'}
               </p>
             </div>
           </div>
         </section>
 
+        {/* Development Works & Key Sanctions Section */}
+        <WorkSpreads projects={projects} />
+
         {/* Legislative Interventions Section */}
         <section id="assembly" className="section bg-off-white">
           <div className="container">
             <div style={{ maxWidth: '850px', marginBottom: '2.5rem' }}>
-              <div className="tag-label">
+              <div className="tag-label green">
                 {isTelugu ? 'అధికారిక హన్సార్డ్ రికార్డు' : 'Official Hansard Proceedings'}
               </div>
               <h2 className="section-title">
@@ -97,7 +73,7 @@ export default function WorkPage() {
               </h2>
               <p className="section-subtitle">
                 {isTelugu
-                  ? 'శాసనసభ రికార్డుల ద్వారా నమోదైన ముఖ్యమైన ప్రసంగాలు మరియు విధానపరమైన డిమాండ్లు.'
+                  ? 'శాసనసభ రికార్డుల ద్వారా నమోదైన ముఖ్యమైన ప్రసంగాలు, రైతాంగ హక్కులు మరియు విధానపరమైన డిమాండ్లు.'
                   : 'Chronological proceedings and policy interventions delivered on the floor of the House.'}
               </p>
             </div>

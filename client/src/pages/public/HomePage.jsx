@@ -7,6 +7,7 @@ import StoryGrid from '../../components/public/StoryGrid';
 import JourneyTimeline from '../../components/public/JourneyTimeline';
 import ConstituencyOverview from '../../components/public/ConstituencyOverview';
 import FeaturedAdvocacy from '../../components/public/FeaturedAdvocacy';
+import WorkSpreads from '../../components/public/WorkSpreads';
 import RecentActivities from '../../components/public/RecentActivities';
 import GalleryGrid from '../../components/public/GalleryGrid';
 import VideoReelShowcase from '../../components/public/VideoReelShowcase';
@@ -94,6 +95,10 @@ export default function HomePage() {
 
         <ErrorBoundary>
           <ConstituencyOverview constituency={constituency} />
+        </ErrorBoundary>
+
+        <ErrorBoundary>
+          <WorkSpreads projects={projects} />
         </ErrorBoundary>
 
         <ErrorBoundary>

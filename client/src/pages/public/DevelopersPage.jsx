@@ -33,7 +33,7 @@ export default function DevelopersPage({ settings }) {
       roleTe: 'ఫ్రంట్‌ఎండ్ ఆర్కిటెక్ట్ & యూఐ/యూఎక్స్ ఇంజనీర్',
       bio: 'Engineered the editorial vanilla CSS3 design system, responsive touch gestures, scroll-stack animations, and interactive video theatre experience.',
       bioTe: 'ఎడిటోరియల్ సీఎస్‌ఎస్3 డిజైన్ సిస్టమ్, రెస్పాన్సివ్ మొబైల్ టచ్ యానిమేషన్లు, స్క్రోల్-స్టాక్ ఆర్కిటెక్చర్ మరియు ఇంటరాక్టివ్ వీడియో థియేటర్‌ను తీర్చిదిద్దారు.',
-      image: null,
+      image: '/images/developers/sunny-pendela.png',
       initials: 'PS',
       linkedin: 'https://www.linkedin.com/in/sunny-pendela-280a69363/',
       skills: ['React 18', 'UI/UX Design', 'CSS3 Architecture', 'Fluid Responsive']

@@ -1467,3 +1467,328 @@
   font-family: var(--updates-font-telugu), var(--updates-font-display) !important;
   line-height: 1.4 !important;
 }
+
+/* ==========================================================================
+   INTERACTIVE SHARE UPDATE MODAL & EMBEDDED CARD PREVIEW
+   ========================================================================== */
+.updates-share-modal-backdrop {
+  position: fixed;
+  inset: 0;
+  z-index: 10000;
+  background: rgba(15, 14, 13, 0.78);
+  backdrop-filter: blur(8px);
+  -webkit-backdrop-filter: blur(8px);
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  padding: 1.25rem;
+  animation: updatesFadeIn 0.25s ease;
+  overflow-y: auto;
+}
+
+.updates-share-modal {
+  background: #FFFFFF;
+  border-radius: var(--updates-radius-lg, 18px);
+  max-width: 660px;
+  width: 100%;
+  max-height: 90vh;
+  display: flex;
+  flex-direction: column;
+  overflow: hidden;
+  box-shadow: 0 24px 60px rgba(0, 0, 0, 0.35);
+  border: 1px solid rgba(0, 0, 0, 0.12);
+  animation: updatesSlideUp 0.3s cubic-bezier(0.16, 1, 0.3, 1);
+}
+
+.share-modal-top-bar {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  padding: 1.15rem 1.5rem;
+  background: #FAF9F5;
+  border-bottom: 1px solid var(--updates-border-subtle, #EBE8E1);
+}
+
+.share-modal-title-wrap {
+  display: flex;
+  align-items: center;
+  gap: 0.65rem;
+}
+
+.share-modal-title {
+  font-family: var(--updates-font-display);
+  font-size: 1.15rem;
+  font-weight: 700;
+  color: var(--updates-primary, #1B1917);
+  margin: 0;
+}
+
+.share-modal-close-btn {
+  background: transparent;
+  border: none;
+  font-size: 1.4rem;
+  line-height: 1;
+  color: var(--updates-muted, #78716C);
+  cursor: pointer;
+  padding: 0.35rem;
+  border-radius: 50%;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  transition: all 0.2s ease;
+}
+
+.share-modal-close-btn:hover {
+  background: rgba(0, 0, 0, 0.06);
+  color: var(--updates-primary, #1B1917);
+}
+
+.share-modal-scrollable-body {
+  padding: 1.5rem;
+  overflow-y: auto;
+  display: flex;
+  flex-direction: column;
+  gap: 1.25rem;
+  background: #FAF9F5;
+}
+
+/* Share Preview Card */
+.share-card-preview {
+  background: #FFFFFF;
+  border: 1px solid var(--updates-border-subtle, #EBE8E1);
+  border-radius: var(--updates-radius-md, 14px);
+  overflow: hidden;
+  box-shadow: 0 4px 20px rgba(0, 0, 0, 0.05);
+}
+
+.share-leader-strip {
+  display: flex;
+  align-items: center;
+  gap: 0.85rem;
+  padding: 0.95rem 1.25rem;
+  background: #FCFBF9;
+  border-bottom: 1px solid var(--updates-border-subtle, #EBE8E1);
+}
+
+.share-sathanna-avatar {
+  width: 50px;
+  height: 50px;
+  border-radius: 50%;
+  object-fit: cover;
+  border: 2px solid var(--updates-accent, #661D26);
+  box-shadow: 0 2px 8px rgba(102, 29, 38, 0.2);
+  flex-shrink: 0;
+}
+
+.share-leader-info {
+  display: flex;
+  flex-direction: column;
+  gap: 2px;
+}
+
+.share-leader-name {
+  font-family: var(--updates-font-display);
+  font-size: 0.98rem;
+  font-weight: 700;
+  color: var(--updates-primary, #1B1917);
+  display: flex;
+  align-items: center;
+  gap: 0.45rem;
+}
+
+.share-verified-badge {
+  color: #1877F2;
+  display: inline-flex;
+}
+
+.share-leader-role {
+  font-size: 0.76rem;
+  font-weight: 600;
+  color: var(--updates-accent, #661D26);
+}
+
+.share-card-media {
+  position: relative;
+  width: 100%;
+  aspect-ratio: 16 / 9.5;
+  overflow: hidden;
+  background: #1B1917;
+}
+
+.share-card-media img {
+  width: 100%;
+  height: 100%;
+  object-fit: cover;
+}
+
+.share-card-category-pill {
+  position: absolute;
+  top: 12px;
+  left: 12px;
+  background: rgba(102, 29, 38, 0.92);
+  color: #FFFFFF;
+  font-size: 0.72rem;
+  font-weight: 700;
+  padding: 4px 10px;
+  border-radius: 4px;
+  letter-spacing: 0.03em;
+  backdrop-filter: blur(4px);
+}
+
+.share-card-content {
+  padding: 1.25rem;
+  display: flex;
+  flex-direction: column;
+  gap: 0.65rem;
+}
+
+.share-card-meta {
+  font-size: 0.8rem;
+  font-weight: 600;
+  color: var(--updates-muted, #78716C);
+}
+
+.share-card-title {
+  font-family: var(--updates-font-display);
+  font-size: 1.15rem;
+  font-weight: 700;
+  line-height: 1.35;
+  color: var(--updates-primary, #1B1917);
+  margin: 0;
+}
+
+.share-card-lead {
+  font-size: 0.88rem;
+  line-height: 1.6;
+  color: var(--updates-secondary, #44403C);
+  margin: 0;
+  display: -webkit-box;
+  -webkit-line-clamp: 4;
+  -webkit-box-orient: vertical;
+  overflow: hidden;
+}
+
+.share-card-url-box {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  gap: 0.5rem;
+  padding: 0.65rem 0.85rem;
+  background: #FAF9F5;
+  border: 1px dashed var(--updates-border, #D6D2C4);
+  border-radius: 6px;
+  margin-top: 0.5rem;
+}
+
+.share-card-url-text {
+  font-size: 0.78rem;
+  color: var(--updates-accent, #661D26);
+  font-weight: 600;
+  word-break: break-all;
+}
+
+.share-card-copy-btn {
+  background: var(--updates-primary, #1B1917);
+  color: #FFFFFF;
+  border: none;
+  font-size: 0.74rem;
+  font-weight: 700;
+  padding: 5px 12px;
+  border-radius: 4px;
+  cursor: pointer;
+  white-space: nowrap;
+  transition: opacity 0.2s;
+}
+
+.share-card-copy-btn:hover {
+  opacity: 0.88;
+}
+
+/* Sharing Channels Toolbar */
+.share-channels-section {
+  display: flex;
+  flex-direction: column;
+  gap: 0.75rem;
+}
+
+.share-channels-title {
+  font-size: 0.78rem;
+  font-weight: 700;
+  text-transform: uppercase;
+  letter-spacing: 0.08em;
+  color: var(--updates-muted, #78716C);
+  margin: 0;
+}
+
+.share-channels-grid {
+  display: grid;
+  grid-template-columns: repeat(auto-fit, minmax(130px, 1fr));
+  gap: 0.65rem;
+}
+
+.share-channel-btn {
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  gap: 0.5rem;
+  padding: 0.75rem 1rem;
+  border-radius: var(--updates-radius-sm, 8px);
+  font-family: var(--updates-font-body);
+  font-size: 0.82rem;
+  font-weight: 700;
+  border: none;
+  cursor: pointer;
+  text-decoration: none;
+  transition: all 0.2s ease;
+  box-shadow: 0 2px 6px rgba(0, 0, 0, 0.06);
+}
+
+.share-channel-btn:hover {
+  transform: translateY(-2px);
+  box-shadow: 0 6px 16px rgba(0, 0, 0, 0.12);
+}
+
+.share-channel-btn.whatsapp {
+  background: #25D366;
+  color: #FFFFFF;
+}
+
+.share-channel-btn.facebook {
+  background: #1877F2;
+  color: #FFFFFF;
+}
+
+.share-channel-btn.instagram {
+  background: linear-gradient(45deg, #F58529, #DD2A7B, #8134AF, #515BD4);
+  color: #FFFFFF;
+}
+
+.share-channel-btn.native-share {
+  background: #1B1917;
+  color: #FFFFFF;
+}
+
+.share-channel-btn.copy-post {
+  background: #FFFFFF;
+  color: var(--updates-primary, #1B1917);
+  border: 1px solid var(--updates-border, #D6D2C4);
+}
+
+.share-channel-btn.copy-post:hover {
+  background: #F5F4EE;
+}
+
+/* Primary share trigger button */
+.latest-updates .share-btn.share-preview-trigger {
+  background: var(--updates-accent, #661D26);
+  color: #FFFFFF;
+  border-color: var(--updates-accent, #661D26);
+  font-weight: 700;
+  padding: 0.4rem 0.85rem;
+}
+
+.latest-updates .share-btn.share-preview-trigger:hover {
+  background: var(--updates-accent-dark, #4A141B);
+  color: #FFFFFF;
+  box-shadow: 0 4px 12px rgba(102, 29, 38, 0.25);
+}

@@ -6,6 +6,114 @@ import '../../styles/latest-updates.css';
 // Verified Field Dispatches & Official Constituency Updates with Multi-Photo Records
 export const LATEST_UPDATE_RECORDS = [
   {
+    id: 'update-kothapalligori-welfare-2026-11-29',
+    categoryKey: 'welfare',
+    date: '2026-11-29',
+    dateFormattedEn: '29 November 2026',
+    dateFormattedTe: '29 నవంబర్ 2026',
+    pressNoteLabelEn: 'Women Welfare & Indiramma Insurance',
+    pressNoteLabelTe: 'మహిళా సంక్షేమం & ఇందిరమ్మ బీమా',
+    locationEn: 'Kothapalligori Mandal (12 Villages)',
+    locationTe: 'కొత్తపల్లిగోరి మండలం (12 గ్రామాలు)',
+    categoryEn: 'Public Welfare',
+    categoryTe: 'ప్రజా సంక్షేమం',
+    titleEn: 'Congress People’s Government Prioritizes Women’s Welfare – Indiramma Life Insurance Delivers Financial Security to Every Family: MLA Sri Gandra Satyanarayana Rao',
+    titleTe: 'మహిళా సంక్షేమానికి కాంగ్రెస్ ప్రజా ప్రభుత్వం పెద్దపీట.. ప్రతి కుటుంబానికి భరోసా కల్పించడమే ఇందిరమ్మ కుటుంబ జీవిత బీమా లక్ష్యం – ఎమ్మెల్యే జీఎస్సార్',
+    leadEn:
+      'Bhupalpalle MLA Sri Gandra Satyanarayana Rao participated in an extensive awareness programme on the Indiramma Family Life Insurance scheme and distributed Indiramma sarees across 12 villages in Kothapalligori Mandal, including Chanchupalli, Ramagundalapalli, Jaggayyapeta, Sultanpur, Venkateshwarlapalli, Kondraopeta, Kothapalli, Nizampalli, Gandhinagar, Kothapalligori, Rajakkapalli, and Vijayapalli.',
+    leadTe:
+      'భూపాలపల్లి నియోజకవర్గంలోని కొత్తపల్లిగోరి మండల పరిధిలోని చంచుపల్లి, రామగుండాలపల్లి, జగ్గయ్యపేట, సుల్తాన్‌పూర్, వెంకటేశ్వర్లపల్లి, కొండ్రావుపేట, కొత్తపల్లి, నిజాంపల్లి, గాంధీనగర్, కొత్తపల్లిగోరి, రాజక్కపల్లి, విజయపల్లి గ్రామాల్లో నిర్వహించిన ఇందిరమ్మ కుటుంబ జీవిత బీమా పథకంపై అవగాహన కార్యక్రమం, ఇందిరమ్మ చీరల పంపిణీ కార్యక్రమాల్లో ఎమ్మెల్యే గండ్ర సత్యనారాయణ రావు గారు పాల్గొన్నారు. మహిళా సంక్షేమానికి కాంగ్రెస్ ప్రజా ప్రభుత్వం పెద్దపీట వేస్తోందని, ప్రతి పేద కుటుంబానికి ఆర్థిక భద్రత కల్పించాలనే సంకల్పంతో ఈ పథకం ప్రారంభించబడిందని తెలిపారు.',
+    mainImage: '/images/updates/kothapalligori-indiramma-sarees-1.jpg',
+    photos: [
+      {
+        id: 'koth-1',
+        url: '/images/updates/kothapalligori-indiramma-sarees-1.jpg',
+        titleEn: 'MLA Sri Gandra Satyanarayana Rao Distributing Indiramma Sarees',
+        titleTe: 'మహిళలకు ఇందిరమ్మ చీరలను అందజేస్తున్న ఎమ్మెల్యే గండ్ర సత్యనారాయణ రావు',
+        captionEn: 'MLA Sri Gandra Satyanarayana Rao distributing Indiramma sarees to women beneficiaries across Kothapalligori Mandal.',
+        captionTe: 'కొత్తపల్లిగోరి మండలంలో మహిళా లబ్ధిదారులకు గౌరవప్రదంగా ఇందిరమ్మ చీరలను అందజేస్తున్న ఎమ్మెల్యే గండ్ర సత్యనారాయణ రావు గారు.'
+      },
+      {
+        id: 'koth-2',
+        url: '/images/updates/kothapalligori-indiramma-sarees-2.jpg',
+        titleEn: 'Awareness Session on Indiramma Family Life Insurance Scheme',
+        titleTe: 'ఇందిరమ్మ కుటుంబ జీవిత బీమా పథకం అవగాహన సభలో ప్రసంగం',
+        captionEn: 'Explaining the ₹5 Lakh life insurance coverage designed to support families in times of tragedy.',
+        captionTe: 'కుటుంబానికి పెద్దదిక్కు కోల్పోతే రోడ్డున పడకుండా కాంగ్రెస్ ప్రభుత్వం ₹5 లక్షల జీవిత బీమా కల్పిస్తోందని వివరిస్తున్న ఎమ్మెల్యే గారు.'
+      },
+      {
+        id: 'koth-3',
+        url: '/images/updates/kothapalligori-indiramma-sarees-3.jpg',
+        titleEn: 'Interactive Dialogue with Rural Women and Local Leaders',
+        titleTe: 'గ్రామ ప్రజలు, మహిళలతో ముఖాముఖి సంభాషిస్తున్న ఎమ్మెల్యే సాతన్న',
+        captionEn: 'Calling upon every eligible household across the 12 villages to register for welfare schemes.',
+        captionTe: 'సంక్షేమ పథకాలను సద్వినియోగం చేసుకోవాలని ప్రజలకు పిలుపునిస్తూ వినతులు స్వీకరిస్తున్న దృశ్యం.'
+      }
+    ]
+  },
+  {
+    id: 'update-bhupalpalle-rural-tour-2026-11-29',
+    categoryKey: 'development',
+    date: '2026-11-29',
+    dateFormattedEn: '29 November 2026',
+    dateFormattedTe: '29 నవంబర్ 2026',
+    pressNoteLabelEn: 'Rural Development & Anganwadi Foundation',
+    pressNoteLabelTe: 'గ్రామీణాభివృద్ధి & అంగన్వాడీ శంకుస్థాపనలు',
+    locationEn: 'Bhupalpalle Rural Mandal (13 Villages)',
+    locationTe: 'భూపాలపల్లి రూరల్ మండలం (13 గ్రామాలు)',
+    categoryEn: 'Development Works',
+    categoryTe: 'గ్రామీణాభివృద్ధి',
+    titleEn: 'High Priority for Village Development and Women’s Welfare: MLA Sri Gandra Satyanarayana Rao Tours 13 Habitations in Bhupalpalle Rural Mandal',
+    titleTe: 'గ్రామాల అభివృద్ధికి పెద్దపీట.. మహిళా సంక్షేమానికి ప్రాధాన్యత – ఎమ్మెల్యే గండ్ర సత్యనారాయణ రావు గారు',
+    leadEn:
+      'Bhupalpalle MLA Sri Gandra Satyanarayana Rao conducted an extensive whirlwind development tour across 13 villages in Bhupalpalle Rural Mandal, including Nagaram, Dudekulapalli, Gollabuddhram, Rampur, Jangalapalli, Vempalli, Peddapur, Gorlaveedu, Kompally, and surrounding hamlets. The MLA laid foundation stones for Mahila Samakhya community buildings, Anganwadi centers, and distributed Indiramma sarees and insurance cards.',
+    leadTe:
+      'భూపాలపల్లి రూరల్ మండల పరిధిలోని నాగరం, దూదేకులపల్లి, గొల్లబుద్ధారం, రాంపూర్, జంగాలపల్లి, వేంపల్లి, పెద్దపూర్, గొర్లవీడు, కొంపల్లి తదితర 13 గ్రామాల్లో ఎమ్మెల్యే శ్రీ గండ్ర సత్యనారాయణ రావు గారు విస్తృతంగా పర్యటించారు. పలు గ్రామాల్లో మహిళా సమాఖ్య భవనాలు, అంగన్వాడీ కేంద్రాల నిర్మాణాలకు శంకుస్థాపనలు చేసి, ఇందిరమ్మ చీరల పంపిణీ మరియు బీమా అవగాహన సదస్సుల్లో పాల్గొన్నారు.',
+    mainImage: '/images/updates/bhupalpalle-rural-welfare-tour-1.jpg',
+    photos: [
+      {
+        id: 'bpr-1',
+        url: '/images/updates/bhupalpalle-rural-welfare-tour-1.jpg',
+        titleEn: 'Laying Foundation Stone for Mahila Samakhya Building in Rural Mandal',
+        titleTe: 'భూపాలపల్లి రూరల్ మండలంలో మహిళా సమాఖ్య భవన నిర్మాణానికి శంకుస్థాపన',
+        captionEn: 'MLA Sri Gandra Satyanarayana Rao laying foundation stones for modern infrastructure across villages.',
+        captionTe: 'గ్రామీణ ప్రాంతాల్లో మహిళా సాధికారత, సమావేశాల కోసం మహిళా సమాఖ్య భవన నిర్మాణానికి శంకుస్థాపన చేస్తున్న ఎమ్మెల్యే గారు.'
+      },
+      {
+        id: 'bpr-2',
+        url: '/images/updates/bhupalpalle-rural-welfare-tour-2.jpg',
+        titleEn: 'Inauguration Ceremonies and Special Pujas for Infrastructure Works',
+        titleTe: 'అభివృద్ధి పనుల ప్రారంభోత్సవ పూజల్లో పాల్గొన్న ఎమ్మెల్యే సాతన్న',
+        captionEn: 'Performing traditional rituals before commencing rural community construction projects.',
+        captionTe: 'అభివృద్ధి పనులకు స్థానిక ప్రజలు, ప్రజాప్రతినిధుల సమక్షంలో భూమి పూజ నిర్వహిస్తున్న దృశ్యం.'
+      },
+      {
+        id: 'bpr-3',
+        url: '/images/updates/bhupalpalle-rural-welfare-tour-3.jpg',
+        titleEn: 'Distributing Indiramma Sarees to Rural Beneficiaries',
+        titleTe: 'గ్రామీణ మహిళలకు ఇందిరమ్మ చీరల పంపిణీ',
+        captionEn: 'Handing over sarees to women in rural habitations with warm respect and hospitality.',
+        captionTe: 'పర్యటనలో భాగంగా గ్రామీణ మహిళలకు గౌరవంగా చీరలను అందజేస్తున్న ఎమ్మెల్యే శ్రీ గండ్ర సత్యనారాయణ రావు గారు.'
+      },
+      {
+        id: 'bpr-4',
+        url: '/images/updates/bhupalpalle-rural-welfare-tour-4.jpg',
+        titleEn: 'Public Gathering and Addressing Villagers on Welfare Guarantees',
+        titleTe: 'గ్రామ సభలో ప్రజలను ఉద్దేశించి ప్రసంగిస్తున్న శాసనసభ్యులు',
+        captionEn: 'Emphasizing the Congress government’s unwavering commitment to grassroots rural progress.',
+        captionTe: 'ప్రజా ప్రభుత్వం ప్రతి గ్రామాన్ని అభివృద్ధి పథంలో నడిపిస్తుందని ప్రజలకు భరోసా ఇస్తున్న ఎమ్మెల్యే గారు.'
+      },
+      {
+        id: 'bpr-5',
+        url: '/images/updates/bhupalpalle-rural-welfare-tour-5.jpg',
+        titleEn: 'Grand Welcome by Villagers with Traditional Mangala Harathulu',
+        titleTe: 'గ్రామస్తుల ఘన స్వాగతం, మంగళ హారతులు',
+        captionEn: 'Local villagers welcoming MLA Sri Gandra Satyanarayana Rao warmly during his rural tour.',
+        captionTe: 'గ్రామాల్లో పర్యటిస్తున్న ఎమ్మెల్యే సాతన్నకు మహిళలు, గ్రామస్తులు మంగళ హారతులతో ఆత్మీయ స్వాగతం పలికారు.'
+      }
+    ]
+  },
+  {
     id: 'update-buguloni-jatara-2026-11-24',
     categoryKey: 'field_visits',
     date: '2026-11-24',
@@ -258,66 +366,6 @@ export const LATEST_UPDATE_RECORDS = [
         captionTe: 'టేకుమట్ల మండల రైతులకు మద్దతు ధర అందించేందుకు ధాన్యం తూకం వేస్తున్న ప్రజాప్రతినిధులు.'
       }
     ]
-  },
-  {
-    id: 'update-gorukothapalli-2026-11-06',
-    categoryKey: 'public_meetings',
-    date: '2026-11-06',
-    dateFormattedEn: '06 November 2026',
-    dateFormattedTe: '06 నవంబర్ 2026',
-    pressNoteLabelEn: 'Welfare Cheque Handover',
-    pressNoteLabelTe: 'సంక్షేమ చెక్కుల పంపిణీ',
-    locationEn: 'Gorukothapalli Mandal',
-    locationTe: 'గోరుకొత్తపల్లి మండలం',
-    categoryEn: 'Public Meetings & Welfare',
-    categoryTe: 'ప్రజా సభ & సంక్షేమం',
-    titleEn: 'Distribution of Kalyana Lakshmi & Shaadi Mubarak Cheques in Gorukothapalli Mandal – MLA Sri Gandra Satyanarayana Rao',
-    titleTe: 'గోరుకొత్తపల్లి మండలంలో కళ్యాణలక్ష్మి, షాదీ ముబారక్ చెక్కుల పంపిణీ చేసిన - ఎమ్మెల్యే శ్రీ గండ్ర సత్యనారాయణ రావు',
-    leadEn:
-      'Bhupalpalle MLA Sri Gandra Satyanarayana Rao attended as Chief Guest at the Kalyana Lakshmi and Shaadi Mubarak cheque distribution ceremony held in Gorukothapalli Mandal, handing financial relief to 21 families.',
-    leadTe:
-      'భూపాలపల్లి ఎమ్మెల్యే శ్రీ గండ్ర సత్యనారాయణ రావు గారు గోరుకొత్తపల్లి మండలంలో నిర్వహించిన కళ్యాణలక్ష్మి, షాదీ ముబారక్ చెక్కుల పంపిణీ కార్యక్రమానికి ముఖ్య అతిథిగా హాజరై 21 మంది లబ్ధిదారులకు చెక్కులను స్వయంగా పంపిణీ చేశారు.',
-    mainImage: '/images/updates/gorukothapalli-cheques.jpg',
-    photos: [
-      {
-        id: 'gk-1',
-        url: '/images/updates/gorukothapalli-cheques.jpg',
-        titleEn: 'Kalyana Lakshmi & Shaadi Mubarak Cheque Handover to Beneficiaries',
-        titleTe: 'లబ్ధిదారులకు కళ్యాణలక్ష్మి & షాదీ ముబారక్ చెక్కుల పంపిణీ',
-        captionEn: 'MLA Sri Gandra Satyanarayana Rao handing over financial assistance cheques to 21 beneficiary families in Gorukothapalli Mandal.',
-        captionTe: 'గోరుకొత్తపల్లి మండలంలో 21 మంది లబ్ధిదారుల కుటుంబాలకు చెక్కులను స్వయంగా అందజేస్తున్న ఎమ్మెల్యే గండ్ర సత్యనారాయణ రావు గారు.'
-      }
-    ]
-  },
-  {
-    id: 'update-chityal-development-2026-11-03',
-    categoryKey: 'development',
-    date: '2026-11-03',
-    dateFormattedEn: '03 November 2026',
-    dateFormattedTe: '03 నవంబర్ 2026',
-    pressNoteLabelEn: 'Foundation Stone Unveiling',
-    pressNoteLabelTe: 'అభివృద్ధి పనుల శంకుస్థాపన',
-    locationEn: 'Chityal Mandal',
-    locationTe: 'చిట్యాల మండలం',
-    categoryEn: 'Development Works',
-    categoryTe: 'గ్రామీణాభివృద్ధి',
-    titleEn: 'Foundation Stone Laid for ₹2.14 Crore Development Works in Chityal Mandal – MLA Gandra Satyanarayana Rao',
-    titleTe: 'రూ.2.14 కోట్లతో చిట్యాల మండలంలో అభివృద్ధి పనులకు శంకుస్థాపనలు చేసిన – ఎమ్మెల్యే గండ్ర సత్యనారాయణ రావు',
-    leadEn:
-      'Bhupalpalle MLA Sri Gandra Satyanarayana Rao laid foundation stones for multiple developmental works sanctioned at an estimated cost of ₹2.14 Crore across Chityal Mandal, including women self-help buildings and Anganwadi centers.',
-    leadTe:
-      'భూపాలపల్లి నియోజకవర్గంలోని చిట్యాల మండలంలో సుమారు రూ.2.14 కోట్ల వ్యయంతో చేపట్టనున్న పలు అభివృద్ధి పనులకు (మహిళా సంఘ భవనాలు, అంగన్వాడీ కేంద్రాలు, జీపీ భవనాలు) భూపాలపల్లి ఎమ్మెల్యే శ్రీ గండ్ర సత్యనారాయణ రావు గారు శంకుస్థాపనలు చేశారు.',
-    mainImage: '/images/updates/chityal-development.jpg',
-    photos: [
-      {
-        id: 'ch-1',
-        url: '/images/updates/chityal-development.jpg',
-        titleEn: 'Foundation Stone Unveiling for ₹2.14 Cr Rural Infrastructure in Chityal',
-        titleTe: 'చిట్యాల మండలంలో రూ.2.14 కోట్ల అభివృద్ధి పనుల శిలాఫలకం ఆవిష్కరణ',
-        captionEn: 'MLA Sri Gandra Satyanarayana Rao joined by local women leaders and public representatives laying foundation stones.',
-        captionTe: 'మహిళా ప్రజాప్రతినిధులు, స్థానిక నాయకుల సమక్షంలో శిలాఫలకం ఆవిష్కరిస్తున్న ఎమ్మెల్యే గండ్ర సత్యనారాయణ రావు గారు.'
-      }
-    ]
   }
 ];
 
@@ -487,11 +535,19 @@ export default function LatestUpdatesSection() {
   // Social Sharing State & Handlers
   const [copyFeedback, setCopyFeedback] = useState('');
   const [instagramNotice, setInstagramNotice] = useState(false);
+  const [isShareModalOpen, setIsShareModalOpen] = useState(false);
 
   const shareTitle = isTelugu ? currentStory.titleTe : currentStory.titleEn;
+  const shareLead = isTelugu ? currentStory.leadTe : currentStory.leadEn;
+  const shareLocation = isTelugu ? currentStory.locationTe : currentStory.locationEn;
+  const shareDate = isTelugu ? currentStory.dateFormattedTe : currentStory.dateFormattedEn;
   const shareUrl = typeof window !== 'undefined'
     ? `${window.location.origin}/#latest-updates`
     : 'https://gandrasatyanarayanarao.in/#latest-updates';
+
+  const fullShareText = isTelugu
+    ? `📢 *${currentStory.titleTe}*\n\n🗓️ ${currentStory.dateFormattedTe} | 📍 ${currentStory.locationTe}\n\n${currentStory.leadTe}\n\n🏛️ *ఎమ్మెల్యే శ్రీ గండ్ర సత్యనారాయణ రావు (సాతన్న)*\n🌐 అధికారిక పోర్టల్: ${shareUrl}\n📸 అధికారిక ఇన్‌స్టాగ్రామ్: https://www.instagram.com/gandrasatyanarayanarao`
+    : `📢 *${currentStory.titleEn}*\n\n🗓️ ${currentStory.dateFormattedEn} | 📍 ${currentStory.locationEn}\n\n${currentStory.leadEn}\n\n🏛️ *MLA Sri Gandra Satyanarayana Rao (Sathanna)*\n🌐 Official Portal: ${shareUrl}\n📸 Official Instagram: https://www.instagram.com/gandrasatyanarayanarao`;
 
   const handleCopyLink = async () => {
     try {
@@ -505,36 +561,38 @@ export default function LatestUpdatesSection() {
     }
   };
 
+  const handleCopyPost = async () => {
+    try {
+      await navigator.clipboard.writeText(fullShareText);
+      setCopyFeedback(
+        isTelugu
+          ? 'పూర్తి సమాచారం & లింక్ కాపీ చేయబడింది! ఎక్కడైనా పేస్ట్ చేసుకోవచ్చు.'
+          : 'Full post matter & link copied! Ready to paste anywhere.'
+      );
+      setInstagramNotice(false);
+      setTimeout(() => setCopyFeedback(''), 4000);
+    } catch {
+      setCopyFeedback(shareUrl);
+      setTimeout(() => setCopyFeedback(''), 4000);
+    }
+  };
+
   const handleFacebookShare = () => {
-    const fbUrl = `https://www.facebook.com/sharer/sharer.php?u=${encodeURIComponent(shareUrl)}`;
+    const fbUrl = `https://www.facebook.com/sharer/sharer.php?u=${encodeURIComponent(shareUrl)}&quote=${encodeURIComponent(shareTitle)}`;
     window.open(fbUrl, '_blank', 'noopener,noreferrer');
   };
 
   const handleWhatsAppShare = () => {
-    const text = `*${shareTitle}*\n\n${isTelugu ? currentStory.leadTe : currentStory.leadEn}\n\n🏛️ MLA Sri Gandra Satyanarayana Rao (Sathanna)\n${shareUrl}`;
-    window.open(`https://api.whatsapp.com/send?text=${encodeURIComponent(text)}`, '_blank', 'noopener,noreferrer');
+    window.open(`https://api.whatsapp.com/send?text=${encodeURIComponent(fullShareText)}`, '_blank', 'noopener,noreferrer');
   };
 
   const handleInstagramShare = async () => {
-    const shareText = `${shareTitle}\n\nMLA Sri Gandra Satyanarayana Rao (Sathanna)\nOfficial Portal: ${shareUrl}`;
-    if (navigator.share) {
-      try {
-        await navigator.share({
-          title: shareTitle,
-          text: shareText,
-          url: shareUrl
-        });
-        return;
-      } catch (err) {
-        // user cancelled or share failed, fallback
-      }
-    }
     try {
-      await navigator.clipboard.writeText(`${shareText}\n\nOfficial Instagram: https://www.instagram.com/gandrasatyanarayanarao`);
+      await navigator.clipboard.writeText(`${fullShareText}\n\nOfficial Instagram: https://www.instagram.com/gandrasatyanarayanarao`);
       setCopyFeedback(
         isTelugu
-          ? 'లింక్ & సమాచారం కాపీ చేయబడింది! మీ Instagram Story లేదా పోస్ట్‌లో అతికించండి.'
-          : 'Headline & link copied! Paste directly into your Instagram Story link sticker.'
+          ? 'సమాచారం & లింక్ కాపీ చేయబడింది! మీ Instagram Story లేదా పోస్ట్‌లో పేస్ట్ చేయండి.'
+          : 'Post matter & link copied! Paste directly into your Instagram Story link sticker.'
       );
       setInstagramNotice(true);
       setTimeout(() => {
@@ -543,6 +601,40 @@ export default function LatestUpdatesSection() {
       }, 5000);
     } catch {
       window.open('https://www.instagram.com/gandrasatyanarayanarao', '_blank', 'noopener,noreferrer');
+    }
+  };
+
+  const handleNativeShare = async () => {
+    if (typeof navigator !== 'undefined' && navigator.share) {
+      try {
+        if (navigator.canShare && currentPhoto?.url) {
+          try {
+            const res = await fetch(currentPhoto.url);
+            const blob = await res.blob();
+            const file = new File([blob], 'update.jpg', { type: blob.type || 'image/jpeg' });
+            if (navigator.canShare({ files: [file] })) {
+              await navigator.share({
+                files: [file],
+                title: shareTitle,
+                text: fullShareText,
+                url: shareUrl
+              });
+              return;
+            }
+          } catch (e) {
+            // fallback to standard share without file
+          }
+        }
+        await navigator.share({
+          title: shareTitle,
+          text: fullShareText,
+          url: shareUrl
+        });
+      } catch (err) {
+        // user cancelled
+      }
+    } else {
+      handleCopyPost();
     }
   };
 
@@ -725,6 +817,23 @@ export default function LatestUpdatesSection() {
                 </span>
 
                 <div className="share-bar-actions">
+                  <button
+                    type="button"
+                    className="share-btn share-preview-trigger"
+                    onClick={() => setIsShareModalOpen(true)}
+                    aria-label="Open Share Preview Card"
+                    title={isTelugu ? 'సమాచారంతో కూడిన కార్డును ప్రివ్యూ చేసి షేర్ చేయండి' : 'Preview & Share Update Card'}
+                  >
+                    <svg width="13" height="13" viewBox="0 0 24 24" fill="none" stroke="currentColor" strokeWidth="2.4">
+                      <circle cx="18" cy="5" r="3" />
+                      <circle cx="6" cy="12" r="3" />
+                      <circle cx="18" cy="19" r="3" />
+                      <line x1="8.59" y1="13.51" x2="15.42" y2="17.49" />
+                      <line x1="15.41" y1="6.51" x2="8.59" y2="10.49" />
+                    </svg>
+                    <span>{isTelugu ? 'కార్డ్ షేర్' : 'Share Card'}</span>
+                  </button>
+
                   <button
                     type="button"
                     className="share-btn whatsapp"
@@ -1105,6 +1214,175 @@ export default function LatestUpdatesSection() {
               <span className="updates-lightbox-counter">
                 {activePhotoSubIdx + 1} / {storyPhotos.length}
               </span>
+            </div>
+          </div>
+        </div>
+      )}
+
+      {/* ====================================================================
+          06. INTERACTIVE SHARE UPDATE MODAL WITH SATHANNA PHOTO & MATTER
+          ==================================================================== */}
+      {isShareModalOpen && (
+        <div
+          className="updates-share-modal-backdrop"
+          onClick={() => setIsShareModalOpen(false)}
+          role="dialog"
+          aria-modal="true"
+          aria-labelledby="share-modal-title"
+        >
+          <div
+            className="updates-share-modal"
+            onClick={(e) => e.stopPropagation()}
+          >
+            {/* Modal Top Bar */}
+            <div className="share-modal-top-bar">
+              <div className="share-modal-title-wrap">
+                <svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" strokeWidth="2.2">
+                  <circle cx="18" cy="5" r="3" />
+                  <circle cx="6" cy="12" r="3" />
+                  <circle cx="18" cy="19" r="3" />
+                  <line x1="8.59" y1="13.51" x2="15.42" y2="17.49" />
+                  <line x1="15.41" y1="6.51" x2="8.59" y2="10.49" />
+                </svg>
+                <h3 id="share-modal-title" className="share-modal-title">
+                  {isTelugu ? 'అధికారిక ప్రజా సమాచారం - షేర్ చేయండి' : 'Share Official Field Dispatch'}
+                </h3>
+              </div>
+              <button
+                type="button"
+                className="share-modal-close-btn"
+                onClick={() => setIsShareModalOpen(false)}
+                aria-label="Close share dialog"
+              >
+                ✕
+              </button>
+            </div>
+
+            {/* Scrollable Body */}
+            <div className="share-modal-scrollable-body">
+              {/* Visual Card Preview */}
+              <div className="share-card-preview">
+                {/* Sathanna Leader Header Strip */}
+                <div className="share-leader-strip">
+                  <img
+                    src="/images/about/portrait-namaste.png"
+                    alt="MLA Gandra Satyanarayana Rao"
+                    className="share-sathanna-avatar"
+                  />
+                  <div className="share-leader-info">
+                    <span className="share-leader-name">
+                      {isTelugu ? 'శ్రీ గండ్ర సత్యనారాయణ రావు (సాతన్న)' : 'Sri Gandra Satyanarayana Rao (Sathanna)'}
+                      <svg className="share-verified-badge" width="16" height="16" viewBox="0 0 24 24" fill="currentColor">
+                        <path d="M12 2C6.48 2 2 6.48 2 12s4.48 10 10 10 10-4.48 10-10S17.52 2 12 2zm-2 15l-5-5 1.41-1.41L10 14.17l7.59-7.59L19 8l-9 9z" />
+                      </svg>
+                    </span>
+                    <span className="share-leader-role">
+                      {isTelugu
+                        ? 'శాసనసభ్యులు · 108 - భూపాలపల్లి నియోజకవర్గం'
+                        : 'Member of Legislative Assembly · 108 - Bhupalpalle'}
+                    </span>
+                  </div>
+                </div>
+
+                {/* Event Photo */}
+                <div className="share-card-media">
+                  <img
+                    src={currentPhoto.url}
+                    alt={shareTitle}
+                  />
+                  <span className="share-card-category-pill">
+                    {isTelugu ? currentStory.categoryTe : currentStory.categoryEn}
+                  </span>
+                </div>
+
+                {/* Matter Content */}
+                <div className="share-card-content">
+                  <div className="share-card-meta">
+                    🗓️ {shareDate} &nbsp;·&nbsp; 📍 {shareLocation}
+                  </div>
+                  <h4 className="share-card-title">{shareTitle}</h4>
+                  <p className="share-card-lead">{shareLead}</p>
+
+                  {/* Portal Link Box */}
+                  <div className="share-card-url-box">
+                    <span className="share-card-url-text">{shareUrl}</span>
+                    <button
+                      type="button"
+                      className="share-card-copy-btn"
+                      onClick={handleCopyLink}
+                    >
+                      {isTelugu ? 'లింక్ కాపీ' : 'Copy Link'}
+                    </button>
+                  </div>
+                </div>
+              </div>
+
+              {/* Share Channels Section */}
+              <div className="share-channels-section">
+                <span className="share-channels-title">
+                  {isTelugu ? 'షేర్ చేయడానికి ఎంపిక చేసుకోండి:' : 'Select Share Destination:'}
+                </span>
+
+                <div className="share-channels-grid">
+                  <button
+                    type="button"
+                    className="share-channel-btn whatsapp"
+                    onClick={handleWhatsAppShare}
+                  >
+                    <span>WhatsApp</span>
+                  </button>
+
+                  <button
+                    type="button"
+                    className="share-channel-btn facebook"
+                    onClick={handleFacebookShare}
+                  >
+                    <span>Facebook</span>
+                  </button>
+
+                  <button
+                    type="button"
+                    className="share-channel-btn instagram"
+                    onClick={handleInstagramShare}
+                  >
+                    <span>Instagram</span>
+                  </button>
+
+                  <button
+                    type="button"
+                    className="share-channel-btn copy-post"
+                    onClick={handleCopyPost}
+                  >
+                    <span>{isTelugu ? 'పూర్తి పోస్ట్ కాపీ' : 'Copy Full Post'}</span>
+                  </button>
+
+                  {typeof navigator !== 'undefined' && navigator.share && (
+                    <button
+                      type="button"
+                      className="share-channel-btn native-share"
+                      onClick={handleNativeShare}
+                    >
+                      <span>{isTelugu ? 'యాప్‌లకు షేర్' : 'Share to Apps'}</span>
+                    </button>
+                  )}
+                </div>
+
+                {copyFeedback && (
+                  <div className="share-feedback-toast" role="status" style={{ marginTop: '0.5rem' }}>
+                    <span>{copyFeedback}</span>
+                    {instagramNotice && (
+                      <a
+                        href="https://www.instagram.com/gandrasatyanarayanarao"
+                        target="_blank"
+                        rel="noopener noreferrer"
+                        className="share-toast-action"
+                      >
+                        {isTelugu ? 'ఇన్‌స్టాగ్రామ్ తెరవండి →' : 'Open Instagram →'}
+                      </a>
+                    )}
+                  </div>
+                )}
+              </div>
             </div>
           </div>
         </div>
