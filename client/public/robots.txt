@@ -6,7 +6,6 @@ Allow: /constituency
 Allow: /gallery
 Allow: /contact
 Allow: /copyright
-Allow: /developers
 Allow: /images/
 Allow: /media/
 

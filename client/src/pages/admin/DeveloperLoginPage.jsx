@@ -1,5 +1,5 @@
 import React, { useEffect, useState } from 'react';
-import { useNavigate, Link } from 'react-router-dom';
+import { useNavigate } from 'react-router-dom';
 import { useAuth } from '../../context/AuthContext';
 
 export default function DeveloperLoginPage() {
@@ -48,12 +48,6 @@ export default function DeveloperLoginPage() {
         >
           <span>Open Admin Dashboard Now →</span>
         </button>
-
-        <div style={{ marginTop: '1.5rem' }}>
-          <Link to="/developers" style={{ color: '#94A3B8', fontSize: '0.82rem', textDecoration: 'underline' }}>
-            View Developers Profile Page
-          </Link>
-        </div>
       </div>
     </div>
   );

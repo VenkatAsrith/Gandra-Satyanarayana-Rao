@@ -39,7 +39,6 @@ export default function Footer({ settings }) {
             <Link to="/contact" className="footer-nav-link">{t('nav.contact')}</Link>
             <Link to="/contact#grievances" className="footer-nav-link">{isTelugu ? 'ప్రజా సమస్యల నమోదు' : 'Public Grievance Intake'}</Link>
             <Link to="/work" className="footer-nav-link">{isTelugu ? 'శాసనసభ అభివృద్ధి పనులు' : 'Sanctioned Works Tracker'}</Link>
-            <Link to="/developers" className="footer-nav-link">{isTelugu ? 'డెవలపర్స్ (Pendela Sunny & VenkatAsrith)' : 'Developers (Sunny & VenkatAsrith)'}</Link>
           </div>
         </div>
 

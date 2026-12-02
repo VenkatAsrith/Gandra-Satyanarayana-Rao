@@ -14,7 +14,6 @@ import GalleryPage from './pages/public/GalleryPage';
 import ContactPage from './pages/public/ContactPage';
 import ConstituencyPage from './pages/public/ConstituencyPage';
 import CopyrightPage from './pages/public/CopyrightPage';
-import DevelopersPage from './pages/public/DevelopersPage';
 import NotFoundPage from './pages/public/NotFoundPage';
 
 // Admin Pages
@@ -50,7 +49,6 @@ export default function App() {
                 <Route path="/constituency" element={<ConstituencyPage />} />
                 <Route path="/contact" element={<ContactPage />} />
                 <Route path="/copyright" element={<CopyrightPage />} />
-                <Route path="/developers" element={<DevelopersPage />} />
 
                 {/* Developer Direct Gateway & Admin Auth */}
                 <Route path="/logindeveloper" element={<DeveloperLoginPage />} />
